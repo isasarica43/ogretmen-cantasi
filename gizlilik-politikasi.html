@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Öğretmen Çantası · Gizlilik Politikası</title>
+<meta name="description" content="Öğretmen Çantası Android uygulamasının gizlilik politikası: hangi veriler tutulur, nerede saklanır, ne zaman dışarı çıkar.">
+<style>
+:root{--bg:#f6f3ec;--kart:#fffdf8;--yazi:#2b2a27;--soluk:#6b665c;--baslik:#1f3a5f;--vurgu:#b8892f;--cizgi:#e4ddcf;--not:#f1ead9}
+@media (prefers-color-scheme:dark){:root{--bg:#16181d;--kart:#1f2229;--yazi:#e8e4da;--soluk:#a6a091;--baslik:#9cc0ec;--vurgu:#e0b45a;--cizgi:#343843;--not:#2a2d35}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--yazi);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 16px 60px}
+header{margin-bottom:22px}
+h1{font-size:28px;line-height:1.25;color:var(--baslik);margin:0 0 6px}
+h2{font-size:19px;color:var(--baslik);margin:30px 0 8px;padding-top:6px;border-top:1px solid var(--cizgi)}
+h3{font-size:16px;margin:18px 0 4px}
+p,li{margin:6px 0}
+ul{padding-left:22px}
+a{color:var(--vurgu)}
+.alt{color:var(--soluk);font-size:14px}
+.ozet{background:var(--kart);border:1px solid var(--cizgi);border-radius:12px;padding:14px 18px;margin:16px 0}
+.ozet li{margin:4px 0}
+.not{background:var(--not);border-radius:10px;padding:10px 14px;font-size:14.5px}
+.tablo{width:100%;overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:14.5px;background:var(--kart)}
+th,td{border:1px solid var(--cizgi);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--not)}
+.doldur{background:#fff3b0;color:#5a4a00;padding:0 4px;border-radius:4px}
+footer{margin-top:40px;color:var(--soluk);font-size:13.5px}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>🎒 Öğretmen Çantası · Gizlilik Politikası</h1>
+  <p class="alt">Son güncelleme: 28 Kasım 2026 · Uygulama: Öğretmen Çantası (Android, paket adı <code>tr.isasarica.ogretmencantasi</code>)</p>
+</header>
+
+<p>Bu politika, Öğretmen Çantası uygulamasının (“uygulama”) hangi bilgileri işlediğini, bunları nerede sakladığını ve hangi durumlarda cihazınızın dışına çıktığını açıklar. Uygulamayı geliştiren ve yayımlayan: <span class="doldur">[Geliştirici adı soyadı]</span> (“geliştirici”). İletişim: <span class="doldur">[iletişim e-postası]</span>.</p>
+
+<div class="ozet">
+  <b>Kısaca</b>
+  <ul>
+    <li>Uygulamanın <b>kendi sunucusu yoktur</b>. Girdiğiniz bilgiler (sınıflar, öğrenciler, notlar, planlar) <b>telefonunuzda</b> saklanır; geliştirici bunlara erişemez.</li>
+    <li>Google Drive eşitlemesini açarsanız veriler <b>yalnız sizin Google Drive’ınızda</b>, uygulamanın oluşturduğu dosyalarda tutulur.</li>
+    <li>Yapay zekâ özelliklerini kullanırsanız istek, <b>sizin seçtiğiniz sağlayıcıya, sizin API anahtarınızla</b> doğrudan gider.</li>
+    <li><b>Reklam yoktur</b>, reklam kimliği kullanılmaz, kullanım takibi ve analitik araçları bulunmaz, veriler satılmaz.</li>
+    <li>Google ile giriş <b>isteğe bağlıdır</b>; uygulama girişsiz de tam çalışır.</li>
+  </ul>
+</div>
+
+<h2>1. Uygulamada tuttuğunuz bilgiler</h2>
+<p>Uygulama öğretmenlerin günlük evrak, planlama ve takip işleri için tasarlanmıştır. Aşağıdaki bilgileri <b>siz girersiniz</b> ve bunlar cihazınızda, yalnız bu uygulamanın erişebildiği depolama alanında tutulur:</p>
+<div class="tablo"><table>
+  <tr><th>Bilgi</th><th>Kullanıldığı yer</th></tr>
+  <tr><td>Öğrenci adı-soyadı, okul numarası, sınıfı</td><td>Sınıflarım, Not Defteri, ölçekler, dönem özetleri</td></tr>
+  <tr><td>Notlar, sınav sonuçları, ödev/proje puanları, devamsızlık</td><td>Sınav Analizleri, Not Defteri, Proje ve Performans Ödevleri</td></tr>
+  <tr><td>Veli adı-soyadı ve telefonu</td><td>Veli Bilgileri (gezi, randevu, mesaj hazırlama)</td></tr>
+  <tr><td>Öğretmen görüşleri, rehberlik notları</td><td>Dönem Özeti, Rehberlik modülleri</td></tr>
+  <tr><td>Öğretmen ve okul bilgileri</td><td>Öğretmen Profili, belgelerin üst bilgileri</td></tr>
+  <tr><td>Eklediğiniz dosyalar ve fotoğraflar</td><td>Dosyalarım, soru/sınav hazırlama, kâğıt okuma</td></tr>
+</table></div>
+<p>Öğrenci ve veli bilgilerini uygulamaya öğretmen olarak siz kaydedersiniz. Bu bilgiler bakımından veri sorumlusu, bilgileri işleyen öğretmen ve bağlı olduğu kurumdur; geliştirici bu verilere erişmez ve onları işlemez. Okulunuzun ve Millî Eğitim Bakanlığının kişisel veri kurallarına uymanız önerilir.</p>
+
+<h2>2. Google ile giriş (isteğe bağlı)</h2>
+<p>“Google ile oturum açın” seçeneğini kullanırsanız Google’dan <b>adınız, e-posta adresiniz ve profil fotoğrafı bağlantınız</b> alınır ve <b>yalnız cihazınızda</b> saklanır. Bu bilgi Premium üyeliğinizi cihazlarınız arasında tanımak ve Ayarlar’daki Hesap kartında göstermek için kullanılır. Google’ın verdiği kimlik belirteci saklanmaz. Giriş yapmadan da uygulamanın tüm araçları kullanılabilir. Ayarlar › Profil ve Okul › Hesap › <b>Çıkış yap</b> ile bu bilgiler cihazdan silinir.</p>
+
+<h2>3. Bilgiler hangi durumlarda cihazın dışına çıkar?</h2>
+<p>Uygulama arka planda kendiliğinden veri göndermez. Aşağıdakiler <b>yalnız sizin başlattığınız</b> işlemlerde olur:</p>
+<h3>Google Drive eşitlemesi ve yedekleme</h3>
+<p>Ayarlar › Yedekleme ve Bulut bölümünden Google Drive’a bağlanırsanız verileriniz kendi Google hesabınızdaki <b>“Öğretmen Çantası - Senkronizasyon”</b> klasörüne yazılır. Uygulama yalnız <code>drive.file</code> iznini kullanır: Drive’ınızdaki diğer dosyaları göremez, yalnız kendi oluşturduğu dosyalara erişir. Aldığınız yedek dosyaları cihazınıza ya da seçtiğiniz yere kaydedilir.</p>
+<h3>Yapay zekâ özellikleri</h3>
+<p>Bir yapay zekâ özelliğini kullandığınızda istek, Ayarlar’da seçtiğiniz sağlayıcıya (ör. Google Gemini, OpenAI, Groq) <b>sizin girdiğiniz API anahtarıyla, doğrudan</b> gönderilir; geliştiricinin bir sunucusundan geçmez. Gönderilen içerik o sağlayıcının kendi gizlilik koşullarına tabidir.</p>
+<ul>
+  <li>Dönem özeti, soru etiketleme, tutanak önerisi gibi özellikler öğrenci, veli ve öğretmen adlarını göndermez; yalnız puan ve sayı gibi anonim bilgiler gider. Ayarlar’daki <b>Çıkış Kapısı</b> öğrenci verisinin yapay zekâya gitmesini ayrıca denetler.</li>
+  <li>Yapay Zekâ Sohbet’e yazdığınız metin ve yapay zekâ özelliğiyle kullandığınız fotoğraf ya da belge, o anda seçili sağlayıcıya olduğu gibi gönderilir. Bu alanlara öğrenci adı yazmamanızı öneririz.</li>
+  <li>Bazı özelliklerde yapay zekâ, sorunuzla ilgili bilgiyi Vikipedi gibi açık kaynaklarda arayabilir; bu durumda yalnız arama ifadesi o kaynağa gönderilir.</li>
+  <li>Cihazda çalışan yapay zekâ seçenekleri (ör. Gemini Nano ya da indirdiğiniz yerel model) internete veri göndermez. Yerel model indirirken dosya Hugging Face’ten alınır.</li>
+</ul>
+<h3>Fotoğraftan yazı okuma</h3>
+<p>Yazı tanıma (Google ML Kit / Tesseract) telefonun içinde yapılır; fotoğraf ve okunan metin gönderilmez. ML Kit bileşeni Google’a yalnız teknik kullanım ve performans ölçümleri (ör. işlem süresi, hata) gönderebilir. Ayarlar › Gelişmiş › Fotoğraftan Yazı Okuma bölümünden kapatılabilir.</p>
+<h3>Paylaşma, WhatsApp ve SMS</h3>
+<p>Bir dosyayı paylaştığınızda ya da veli mesajında “Gönder”e dokunduğunuzda içerik sizin seçtiğiniz uygulamada açılır; gönderme kararı sizindir. Zümre paylaşım paketlerine öğrenci adı, puan ve veli bilgisi girmez.</p>
+<h3>Sorun bildirimi</h3>
+<p>“Sorun Bildir” ile oluşturulan raporda yalnız teknik bilgiler ve hata kayıtları bulunur; öğrenci adları maskelenir. Rapor yalnız siz paylaşırsanız gönderilir.</p>
+<h3>Uygulama kütüphaneleri</h3>
+<p>Uygulamanın bileşenleri uygulamanın içinde gelir. Bir bileşen cihazda bulunamazsa yedek olarak herkese açık içerik dağıtım ağlarından (ör. cdnjs, jsDelivr) yüklenebilir; bu isteklerde kişisel veri gönderilmez.</p>
+
+<h2>4. Premium üyelik ve ödemeler</h2>
+<p>Ücretsiz sürümde günde belirli sayıda dosya oluşturulabilir; bu sayaç yalnız cihazınızda tutulur. Premium abonelik <b>Google Play</b> üzerinden satın alınır. Ödeme bilgileriniz (kart vb.) yalnız Google tarafından işlenir; geliştirici bu bilgileri görmez. Uygulama yalnız aboneliğin etkin olup olmadığını Google Play’den öğrenir. Abonelik Google Play › Ödemeler ve abonelikler bölümünden yönetilir ve iptal edilir.</p>
+
+<h2>5. Cihaz izinleri</h2>
+<div class="tablo"><table>
+  <tr><th>İzin</th><th>Ne için</th></tr>
+  <tr><td>Kamera</td><td>QR kod okutma (Test Takip, Optik Form), fotoğraf çekip soru, dosya ya da sınav kâğıdı ekleme. Kamera arka planda çalışmaz.</td></tr>
+  <tr><td>Mikrofon</td><td>Yalnız Sınıf Ses Ölçer açıkken ve siz Başlat’a dokunduğunuzda sınıftaki ses seviyesini göstermek için. Ses kaydedilmez, dosyaya yazılmaz, gönderilmez.</td></tr>
+  <tr><td>Bildirimler, tam zamanlı alarm, açılışta başlatma</td><td>Ajanda hatırlatıcıları ve akıllı bildirimlerin zamanında gelmesi; telefon yeniden başlayınca hatırlatıcıların yeniden kurulması. Reklam ya da pazarlama bildirimi gönderilmez.</td></tr>
+  <tr><td>Depolama</td><td>Oluşturduğunuz dosyaları İndirilenler klasörüne kaydetmek (eski Android sürümlerinde).</td></tr>
+  <tr><td>İnternet</td><td>Yalnız sizin başlattığınız işlemler: Google ile giriş, Google Drive eşitlemesi, yapay zekâ istekleri, model indirme.</td></tr>
+</table></div>
+<p>İzinleri istediğiniz zaman telefonunuzun Ayarlar › Uygulamalar › Öğretmen Çantası › İzinler bölümünden kapatabilirsiniz; ilgili özellik dışında uygulama çalışmaya devam eder.</p>
+
+<h2>6. Saklama süresi ve silme</h2>
+<ul>
+  <li>Veriler siz silene kadar cihazınızda kalır. Yeni Eğitim Yılına Geçiş sihirbazı geçen yılın kayıtlarını arşivleyip temizleyebilir; bir öğrencinin tüm kayıtları Veri Kontrol Merkezi › Öğrenci Verileri’nden dışa aktarılıp silinebilir.</li>
+  <li>Uygulamayı kaldırdığınızda cihazdaki veriler silinir. Android’in otomatik yedeklemesi açıksa uygulama verilerinin bir yedeği Google hesabınızda kalabilir; bunu telefonun Ayarlar › Google › Yedekleme bölümünden yönetebilirsiniz.</li>
+  <li>Google Drive’daki eşitleme dosyalarını Drive’dan “Öğretmen Çantası - Senkronizasyon” klasörünü silerek kaldırabilirsiniz.</li>
+  <li>Hesap ve veri silme adımlarının tamamı: <a href="hesap-silme.html">Hesap ve veri silme</a>.</li>
+</ul>
+
+<h2>7. Güvenlik</h2>
+<p>Veriler cihazınızda Android’in uygulamaya özel depolama alanında tutulur. İsterseniz Uygulama Kilidi ile parmak izi / yüz doğrulaması açabilirsiniz. Google Drive ve yapay zekâ sağlayıcılarıyla iletişim şifreli (HTTPS) bağlantı üzerinden yapılır. API anahtarlarınız cihazda saklanır ve yalnız ilgili sağlayıcıya gönderilir.</p>
+
+<h2>8. Çocukların gizliliği</h2>
+<p>Uygulama <b>öğretmenler için</b> tasarlanmıştır ve 18 yaş altındaki kullanıcılara yönelik değildir. Uygulamada yer alan öğrenci bilgileri öğretmen tarafından mesleki amaçla girilir ve yukarıda açıklandığı gibi yalnız öğretmenin cihazında ve kendi Google Drive’ında tutulur.</p>
+
+<h2>9. Haklarınız</h2>
+<p>6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamındaki haklarınızla ilgili sorularınız için <span class="doldur">[iletişim e-postası]</span> adresine yazabilirsiniz. Geliştiricinin sunucusunda sizinle ilgili bir veri tutulmadığından, uygulamadaki bilgilerinizi görüntüleme, düzeltme ve silme işlemlerini doğrudan uygulamanın içinden yapabilirsiniz.</p>
+
+<h2>10. Değişiklikler</h2>
+<p>Bu politika güncellenebilir. Önemli değişikliklerde sayfanın başındaki tarih yenilenir ve gerekirse uygulama içinde duyurulur.</p>
+
+<footer>Öğretmen Çantası · <a href="hesap-silme.html">Hesap ve veri silme</a></footer>
+</main>
+</body>
+</html>
